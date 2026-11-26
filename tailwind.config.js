@@ -1,34 +1,24 @@
-// tailwind.config.js
-module.exports = {
+/** @type {import('tailwindcss').Config} */
+export default {
   content: ['./index.html', './src/**/*.{js,ts,jsx,tsx}'],
-  theme: {
-    extend: {},
-  },
-  plugins: [],
-}
-// tailwind.config.js
-const defaultTheme = require('tailwindcss/defaultTheme');
-
-module.exports = {
-  content: ['./index.html', './src/**/*.{js,ts,jsx,tsx}'],
+  darkMode: 'class',
   theme: {
     extend: {
-      fontFamily: {
-        graffiti: ['"Permanent Marker"', ...defaultTheme.fontFamily.sans],
+      colors: {
+        cyber: {
+          bg: '#060913',
+          card: '#0a1222',
+          border: '#162b4d',
+          cyan: '#00e5ff',
+          emerald: '#00ff88',
+          accent: '#7928ca'
+        }
       },
+      fontFamily: {
+        mono: ['"Courier New"', 'Consolas', 'Menlo', 'monospace'],
+        sans: ['"Segoe UI"', 'system-ui', '-apple-system', 'sans-serif'],
+      }
     },
-  },
-  plugins: [],
-}
-module.exports = {
-  content: ['./src/**/*.{js,ts,jsx,tsx}'],
-  theme: {
-    extend: {
-  fontFamily: {
-    graffiti: ['BlowBrush', 'cursive'],
-  },
-}
-
   },
   plugins: [],
 };
